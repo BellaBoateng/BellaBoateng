@@ -1,6 +1,6 @@
 # Isabella Boateng | CS + Design Student
 
-Aspiring UX/UI designer and creative technologist passionate about building thoughtful, human-centered digital experiences. I enjoy combining design, code, branding, and storytelling to create projects that feel useful, intentional, and visually engaging.
+Aspiring designer and developer focused on technical design and branding, with a passion for web development, front-end, and UI/UX. I love blending culture with code and creativity to create meaningful and visually engaging digital experiences.
 
 - 🎓 Studying Computer Science & Design with a minor in Brand Management at Northeastern University
 - 🎨 Interests: UI/UX Design, Web Development, Brand Strategy, Visual Identity, and Human-Centered Design
